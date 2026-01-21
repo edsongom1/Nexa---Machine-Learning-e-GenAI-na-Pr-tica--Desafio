@@ -1,27 +1,33 @@
-Para este laboratório da DIO sobre AWS SageMaker Canvas, estruturei o conteúdo com foco em MLOps No-Code, destacando a agilidade analítica que a ferramenta proporciona.
+Para este laboratório da DIO sobre AWS SageMaker Canvas, organizei todo o conteúdo com foco em MLOps No-Code, evidenciando a agilidade analítica e o valor prático que a ferramenta entrega ao longo do ciclo de Machine Learning.
 
 🚀 Previsão de Estoque Inteligente com AWS SageMaker Canvas
-Este repositório contém a documentação e os artefatos do projeto de Machine Learning No-Code para previsão de estoque, desenvolvido durante o bootcamp na Digital Innovation One (DIO). O objetivo é demonstrar como utilizar inteligência artificial para otimizar a cadeia de suprimentos com baixo esforço de codificação, mas alto rigor analítico.
+
+Este repositório reúne a documentação e os artefatos de um projeto de Machine Learning No-Code para previsão de estoque, desenvolvido durante o bootcamp da Digital Innovation One (DIO).
+O principal objetivo é mostrar, de forma prática, como a inteligência artificial pode ser aplicada para otimizar a cadeia de suprimentos, combinando baixo esforço de codificação com alto rigor analítico.
 
 🛠️ Tech Stack & Arquitetura
-Plataforma: [Amazon SageMaker Canvas](https://aws.amazon.com/sagemaker/canvas/)
 
-Dados: Dataset de 500 registros (Séries Temporais)
+Plataforma: Amazon SageMaker Canvas
+
+Dados: Dataset com 500 registros (Séries Temporais)
 
 Abordagem: Time-Series Forecasting (No-Code ML)
 
-Governança: AWS IAM & S3
+Governança: AWS IAM & Amazon S3
 
 📋 Fluxo do Projeto (Step-by-Step)
-Com base no framework proposto no [repositório original](https://github.com/digitalinnovationone/lab-aws-sagemaker-canvas-estoque?tab=readme-ov-file#1-selecionar-dataset), o desenvolvimento seguiu as etapas abaixo:
 
-1. Selecionar Dataset
-Origem: Upload do arquivo [dataset-500-curso-sagemaker-canvas-dio.csv](https://github.com/digitalinnovationone/lab-aws-sagemaker-canvas-estoque/blob/main/datasets/dataset-500-curso-sagemaker-canvas-dio.csv)  para o SageMaker Canvas.
+Seguindo o framework proposto no repositório original, o desenvolvimento do projeto ocorreu conforme as etapas abaixo:
 
-Análise Exploratória Inicial: Identificação das colunas ID_PRODUTO, DIA, FLAG_PROMOCAO e a variável alvo QUANTIDADE_ESTOQUE.
+Selecionar Dataset de Origem
+Upload do arquivo dataset-500-curso-sagemaker-canvas-dio.csv no SageMaker Canvas.
 
-1. Construir e Treinar
-Configuração do Modelo: Seleção do tipo de modelo "Time Series Forecasting".
+Análise Exploratória Inicial
+Identificação das colunas ID_PRODUTO, DIA, FLAG_PROMOCAO e da variável alvo QUANTIDADE_ESTOQUE.
+
+Construção e Treinamento do Modelo
+
+Seleção do tipo de modelo: Time Series Forecasting
 
 Parametrização:
 
@@ -31,34 +37,38 @@ Timestamp: DIA
 
 Target: QUANTIDADE_ESTOQUE
 
-Engine: Utilizado o Standard Build para maior precisão estatística nas métricas de erro.
+Engine: Standard Build, priorizando maior precisão estatística nas métricas de erro.
 
-1. Analisar
-Após o treinamento, o modelo foi avaliado com as seguintes métricas (benchmarks de mercado):
+Análise do Modelo
+Após o treinamento, o modelo foi avaliado com métricas amplamente utilizadas como benchmarks de mercado:
 
-Avg. wQL (Weighted Quantile Loss): Avaliação da precisão da distribuição.
+Avg. wQL (Weighted Quantile Loss): Avaliação da precisão da distribuição das previsões.
 
-MAPE / RMSE: Verificação do desvio padrão das previsões em relação ao estoque real.
+MAPE / RMSE: Medição do desvio das previsões em relação ao estoque real.
 
-Impacto de Variáveis: Verificação de como a FLAG_PROMOCAO influencia os picos de demanda.
+Impacto de Variáveis: Análise da influência da FLAG_PROMOCAO nos picos de demanda.
 
-1. Prever
+Previsões
+
 Single Prediction: Análise pontual de SKUs específicos para os próximos 5 dias.
 
-Batch Prediction: Geração de previsões em massa para todos os produtos do portfólio.
+Batch Prediction: Geração de previsões em massa para todo o portfólio de produtos.
 
-Exportação: Resultados exportados para análise em ferramentas de BI (Power BI/Quicksight).
+Exportação dos Resultados
+Os resultados foram exportados para posterior análise em ferramentas de BI, como Power BI e Amazon QuickSight.
 
 💡 Insights e Conclusões Técnicas
-Como especialista em dados, os principais aprendizados deste laboratório foram:
 
-Agilidade de Negócio: O SageMaker Canvas reduz drasticamente o tempo de Time-to-Market para provas de conceito (PoCs).
+Como especialista em dados, os principais aprendizados extraídos deste laboratório foram:
 
-Qualidade dos Dados (GIGO): Mesmo sendo No-Code, a eficácia do modelo depende diretamente de um pipeline de ETL bem estruturado (como os que construímos com PySpark).
+Agilidade de Negócio: O SageMaker Canvas reduz significativamente o Time-to-Market para provas de conceito (PoCs).
 
-Ajuste de Promocionais: O modelo capturou com sucesso que itens em promoção necessitam de um estoque de segurança ~20% maior.
+Qualidade dos Dados (GIGO): Mesmo em uma abordagem No-Code, a qualidade do modelo depende diretamente de um pipeline de ETL bem estruturado, como aqueles construídos com PySpark.
+
+Ajuste de Promocionais: O modelo identificou corretamente que produtos em promoção exigem um estoque de segurança aproximadamente 20% maior.
 
 👤 Autor
+
 Edson G Chaves
 
 Data Engineer com mais de 20 anos de sólida experiência em Tecnologia da Informação.
@@ -68,4 +78,6 @@ Mestre em Administração de Empresas (MUST University) | MBA em Big Data e Data
 Responsável por soluções de dados no Itaú e entusiasta de IA e LLMOps.
 
 📄 Licença
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](https://www.google.com/search?q=LICENSE) para mais detalhes.
+
+Este projeto está sob a licença MIT.
+Consulte o arquivo LICENSE para mais detalhes.
