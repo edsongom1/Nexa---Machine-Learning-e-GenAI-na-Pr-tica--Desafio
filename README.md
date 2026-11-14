@@ -71,11 +71,7 @@ Ajuste de Promocionais: O modelo identificou corretamente que produtos em promo�
 
 Edson G Chaves
 
-Data Engineer com mais de 20 anos de sólida experiência em Tecnologia da Informação.
-
-Mestre em Administração de Empresas (MUST University) | MBA em Big Data e Data Science (FIAP).
-
-Responsável por soluções de dados no Itaú e entusiasta de IA e LLMOps.
+Data Engineer com anos de sólida experiência em Tecnologia da Informação.
 
 📄 Licença
 
